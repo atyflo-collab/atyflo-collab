@@ -4,31 +4,29 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Jana Cafetería — Ibiza</title>
-  <meta name="description" content="Jana Cafetería en Ibiza. Café, brunch, repostería artesanal y atmósfera mediterránea premium." />
+  <meta name="description" content="Jana Cafetería. Café de especialidad, brunch selecto y repostería artesanal en Ibiza, con un diseño premium minimal." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Marcellus&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=DM+Serif+Display&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
       theme: {
         extend: {
           colors: {
-            cream: '#f7f1e8',
-            oat: '#efe4d3',
-            cocoa: '#4d3428',
-            coffee: '#6b4a37',
-            latte: '#c9a27c',
-            olive: '#75806b',
-            sage: '#a8b5a0',
-            gold: '#d2b173'
+            bone: '#f6f2eb',
+            stone: '#dfd5c8',
+            taupe: '#bfa58a',
+            espresso: '#2e241d',
+            mocha: '#6d5748',
+            mist: '#eef1ee'
           },
           fontFamily: {
             sans: ['Inter', 'system-ui', 'sans-serif'],
-            display: ['Marcellus', 'serif']
+            display: ['DM Serif Display', 'serif']
           },
           boxShadow: {
-            soft: '0 20px 60px rgba(77,52,40,0.12)'
+            soft: '0 18px 50px rgba(46,36,29,0.10)'
           }
         }
       }
@@ -36,79 +34,75 @@
   </script>
   <script src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
 </head>
-<body class="bg-cream text-cocoa font-sans antialiased">
-  <div class="fixed inset-0 -z-10 bg-[radial-gradient(circle_at_top_right,rgba(210,177,115,0.16),transparent_20%),radial-gradient(circle_at_left,rgba(117,128,107,0.14),transparent_18%)]"></div>
+<body class="bg-bone text-espresso font-sans antialiased">
+  <div class="fixed inset-0 -z-10 bg-[radial-gradient(circle_at_top_right,rgba(191,165,138,0.14),transparent_18%),radial-gradient(circle_at_left,rgba(223,213,200,0.24),transparent_22%)]"></div>
 
-  <header class="sticky top-0 z-50 backdrop-blur-xl bg-cream/80 border-b border-cocoa/5">
+  <header class="sticky top-0 z-50 bg-bone/85 backdrop-blur-xl border-b border-black/5">
     <div class="max-w-7xl mx-auto px-6 lg:px-8 h-20 flex items-center justify-between">
       <a href="#" class="block">
         <div class="font-display text-4xl leading-none">Jana</div>
-        <div class="uppercase tracking-[0.35em] text-[10px] text-cocoa/50">cafetería · Ibiza</div>
+        <div class="uppercase tracking-[0.38em] text-[10px] text-espresso/45">cafetería · Ibiza</div>
       </a>
-      <nav class="hidden md:flex items-center gap-8 text-sm text-cocoa/65">
-        <a href="#cafe" class="hover:text-cocoa">Cafetería</a>
-        <a href="#menu" class="hover:text-cocoa">Carta</a>
-        <a href="#galeria" class="hover:text-cocoa">Galería</a>
-        <a href="#contacto" class="hover:text-cocoa">Contacto</a>
+      <nav class="hidden md:flex items-center gap-8 text-sm text-espresso/60">
+        <a href="#concepto" class="hover:text-espresso">Concepto</a>
+        <a href="#carta" class="hover:text-espresso">Carta</a>
+        <a href="#espacio" class="hover:text-espresso">Espacio</a>
+        <a href="#contacto" class="hover:text-espresso">Contacto</a>
       </nav>
-      <a href="#contacto" class="rounded-full bg-cocoa text-white px-5 py-3 text-sm font-bold shadow-soft hover:-translate-y-0.5 transition">Reservar</a>
+      <a href="#contacto" class="rounded-full bg-espresso text-white px-5 py-3 text-sm font-bold shadow-soft hover:-translate-y-0.5 transition">Reservar</a>
     </div>
   </header>
 
   <main>
     <section class="max-w-7xl mx-auto px-6 lg:px-8 pt-8 lg:pt-10">
-      <div class="grid lg:grid-cols-[1.15fr_.85fr] gap-6 items-stretch">
+      <div class="grid lg:grid-cols-[1.18fr_.82fr] gap-6 items-stretch">
         <div class="relative min-h-[78vh] overflow-hidden rounded-[2rem] shadow-soft">
-          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1800&q=80" alt="Cafetería moderna mediterránea" class="absolute inset-0 h-full w-full object-cover">
-          <div class="absolute inset-0 bg-gradient-to-b from-cocoa/15 via-cocoa/25 to-cocoa/75"></div>
+          <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1800&q=80" alt="Cafetería premium minimal" class="absolute inset-0 w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-b from-espresso/10 via-espresso/25 to-espresso/70"></div>
           <div class="relative z-10 h-full flex flex-col justify-end p-8 md:p-12 text-white">
-            <span class="inline-flex w-fit rounded-full border border-white/20 bg-white/10 px-4 py-2 text-[11px] uppercase tracking-[0.28em] backdrop-blur-md">cafetería · brunch · bakery</span>
-            <h1 class="mt-5 max-w-[10ch] font-display text-6xl md:text-8xl leading-[0.9]">La cafetería que apetece entrar.</h1>
-            <p class="mt-5 max-w-2xl text-white/88 text-base md:text-lg leading-8">Un espacio cálido, elegante y muy mediterráneo. Café bueno, brunch bonito, repostería artesanal y una imagen que sí transmite cafetería premium en Ibiza.</p>
+            <span class="inline-flex w-fit rounded-full border border-white/20 bg-white/10 px-4 py-2 text-[11px] uppercase tracking-[0.28em] backdrop-blur-md">specialty coffee · brunch · bakery</span>
+            <h1 class="mt-5 max-w-[9ch] font-display text-6xl md:text-8xl leading-[0.9]">Premium minimal, café real.</h1>
+            <p class="mt-5 max-w-2xl text-white/88 text-base md:text-lg leading-8">Una cafetería con imagen limpia, cuidada y elegante. Mucho producto, buena luz, materiales nobles y una estética sobria que transmite calidad de verdad.</p>
             <div class="mt-8 flex flex-wrap gap-3">
-              <a href="#menu" class="rounded-full bg-white text-cocoa px-6 py-3 text-sm font-extrabold">Ver carta</a>
-              <a href="#galeria" class="rounded-full border border-white/25 bg-white/10 px-6 py-3 text-sm font-semibold backdrop-blur-md">Ver espacio</a>
+              <a href="#carta" class="rounded-full bg-white text-espresso px-6 py-3 text-sm font-extrabold">Ver carta</a>
+              <a href="#espacio" class="rounded-full border border-white/25 bg-white/10 px-6 py-3 text-sm font-semibold backdrop-blur-md">Descubrir espacio</a>
             </div>
           </div>
         </div>
 
         <div class="grid gap-6">
-          <div class="rounded-[2rem] border border-cocoa/5 bg-white/80 p-7 shadow-soft">
-            <div class="grid gap-5 text-sm">
-              <div class="flex justify-between gap-4 border-b border-cocoa/5 pb-4">
-                <span class="uppercase tracking-[0.24em] text-[11px] text-cocoa/45">Dirección</span>
+          <div class="rounded-[2rem] border border-black/5 bg-white/80 p-7 shadow-soft backdrop-blur-sm">
+            <div class="space-y-5 text-sm">
+              <div class="flex justify-between gap-4 border-b border-black/5 pb-4">
+                <span class="uppercase tracking-[0.24em] text-[11px] text-espresso/45">Ubicación</span>
                 <span class="font-semibold text-right">Av. d'Isidor Macabich, 54<br>07800 Eivissa</span>
               </div>
-              <div class="flex justify-between gap-4 border-b border-cocoa/5 pb-4">
-                <span class="uppercase tracking-[0.24em] text-[11px] text-cocoa/45">Horario</span>
-                <span class="font-semibold text-right">Lun — Dom<br>08:30 — 18:00</span>
+              <div class="flex justify-between gap-4 border-b border-black/5 pb-4">
+                <span class="uppercase tracking-[0.24em] text-[11px] text-espresso/45">Horario</span>
+                <span class="font-semibold text-right">Lunes — Domingo<br>08:30 — 18:00</span>
               </div>
-              <div class="flex justify-between gap-4 border-b border-cocoa/5 pb-4">
-                <span class="uppercase tracking-[0.24em] text-[11px] text-cocoa/45">Especialidad</span>
-                <span class="font-semibold text-right">Café, brunch,<br>dulce artesanal</span>
+              <div class="flex justify-between gap-4 border-b border-black/5 pb-4">
+                <span class="uppercase tracking-[0.24em] text-[11px] text-espresso/45">Propuesta</span>
+                <span class="font-semibold text-right">Café de especialidad<br>Brunch selecto</span>
               </div>
               <div class="flex justify-between gap-4">
-                <span class="uppercase tracking-[0.24em] text-[11px] text-cocoa/45">Instagram</span>
-                <span class="font-semibold text-right">@jana_cafeteria</span>
+                <span class="uppercase tracking-[0.24em] text-[11px] text-espresso/45">Contacto</span>
+                <span class="font-semibold text-right">+34 971 12 34 56<br>@jana_cafeteria</span>
               </div>
             </div>
           </div>
 
-          <div class="rounded-[2rem] overflow-hidden shadow-soft relative min-h-[280px]">
-            <img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?auto=format&fit=crop&w=1200&q=80" alt="Café con bollería" class="absolute inset-0 h-full w-full object-cover">
-            <div class="absolute inset-0 bg-gradient-to-t from-cocoa/70 via-cocoa/20 to-transparent"></div>
-            <div class="relative z-10 p-7 h-full flex items-end">
-              <p class="font-display text-4xl leading-none text-white">“Desayunos lentos, café serio y una vibra mediterránea con gusto.”</p>
-            </div>
+          <div class="rounded-[2rem] bg-mist border border-black/5 p-7 shadow-soft">
+            <p class="font-display text-4xl leading-none">“Menos ruido visual. Más café, más gusto y mejor presencia.”</p>
           </div>
 
-          <div x-data="{open:false}" class="rounded-[2rem] bg-cocoa text-white p-7 shadow-soft">
+          <div x-data="{open:false}" class="rounded-[2rem] bg-espresso text-white p-7 shadow-soft">
             <div class="flex items-center justify-between gap-4">
               <div>
                 <div class="uppercase tracking-[0.28em] text-[11px] text-white/45">quick contact</div>
-                <div class="mt-2 font-display text-3xl">Reserva o pregunta</div>
+                <div class="mt-2 font-display text-3xl">Reserva ahora</div>
               </div>
-              <button @click="open=!open" class="rounded-full bg-white text-cocoa px-4 py-2 text-sm font-bold">Abrir</button>
+              <button @click="open=!open" class="rounded-full bg-white text-espresso px-4 py-2 text-sm font-bold">Abrir</button>
             </div>
             <div x-show="open" x-transition class="pt-5 text-white/80 text-sm leading-7">
               WhatsApp: +34 971 12 34 56<br>
@@ -120,102 +114,102 @@
       </div>
     </section>
 
-    <section id="cafe" class="max-w-7xl mx-auto px-6 lg:px-8 py-20">
-      <div class="grid lg:grid-cols-2 gap-8 items-center rounded-[2rem] bg-white/75 border border-cocoa/5 shadow-soft p-8 md:p-12">
+    <section id="concepto" class="max-w-7xl mx-auto px-6 lg:px-8 py-20">
+      <div class="grid lg:grid-cols-2 gap-8 items-center rounded-[2rem] bg-white/75 border border-black/5 shadow-soft p-8 md:p-12">
         <div>
-          <div class="uppercase tracking-[0.32em] text-[11px] text-olive font-bold">la cafetería</div>
-          <h2 class="mt-3 font-display text-5xl md:text-6xl leading-none">Que se note que aquí se viene a desayunar, brunchear y tomar café.</h2>
-          <p class="mt-6 text-cocoa/70 leading-8">He cambiado el enfoque para que deje de parecer una marca lifestyle genérica y pase a sentirse como una cafetería de verdad: barra, café, repostería, mesas, producto apetecible y un tono visual más cálido y creíble.</p>
+          <div class="uppercase tracking-[0.32em] text-[11px] text-mocha font-bold">concepto</div>
+          <h2 class="mt-3 font-display text-5xl md:text-6xl leading-none">Cafetería premium minimal.</h2>
+          <p class="mt-6 text-espresso/70 leading-8">He rehecho el enfoque para que la web se sienta más seria, más elegante y más cercana a una cafetería premium actual: composición limpia, fondos suaves, imágenes bien elegidas y menos exceso decorativo.</p>
           <div class="mt-8 grid sm:grid-cols-3 gap-4">
-            <div class="rounded-3xl bg-oat/60 p-5 border border-cocoa/5">
-              <div class="font-bold">Café</div>
-              <div class="mt-2 text-sm text-cocoa/65">Espresso, flat white, cappuccino y filtrados.</div>
+            <div class="rounded-3xl border border-black/5 bg-bone p-5">
+              <div class="font-bold">Minimal</div>
+              <div class="mt-2 text-sm text-espresso/60">Espacio limpio, aire y jerarquía visual clara.</div>
             </div>
-            <div class="rounded-3xl bg-oat/60 p-5 border border-cocoa/5">
-              <div class="font-bold">Brunch</div>
-              <div class="mt-2 text-sm text-cocoa/65">Tostadas, bowls, huevos y propuestas frescas.</div>
+            <div class="rounded-3xl border border-black/5 bg-bone p-5">
+              <div class="font-bold">Premium</div>
+              <div class="mt-2 text-sm text-espresso/60">Tipografía elegante y tonos sobrios, sin parecer frío.</div>
             </div>
-            <div class="rounded-3xl bg-oat/60 p-5 border border-cocoa/5">
-              <div class="font-bold">Bakery</div>
-              <div class="mt-2 text-sm text-cocoa/65">Croissants, cinnamon rolls y dulce del día.</div>
+            <div class="rounded-3xl border border-black/5 bg-bone p-5">
+              <div class="font-bold">Cafetería</div>
+              <div class="mt-2 text-sm text-espresso/60">Café, brunch, producto y experiencia como centro.</div>
             </div>
           </div>
         </div>
-        <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=1400&q=80" alt="Mesa brunch cafetería" class="rounded-[1.6rem] h-[520px] w-full object-cover">
+        <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1400&q=80" alt="Desayuno premium minimal" class="rounded-[1.6rem] h-[520px] w-full object-cover">
       </div>
     </section>
 
-    <section id="menu" class="max-w-7xl mx-auto px-6 lg:px-8 pb-20">
+    <section id="carta" class="max-w-7xl mx-auto px-6 lg:px-8 pb-20">
       <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-8">
         <div>
-          <div class="uppercase tracking-[0.32em] text-[11px] text-olive font-bold">carta destacada</div>
-          <h2 class="mt-3 font-display text-5xl md:text-6xl leading-none">Más cafetería. Menos postureo.</h2>
+          <div class="uppercase tracking-[0.32em] text-[11px] text-mocha font-bold">carta</div>
+          <h2 class="mt-3 font-display text-5xl md:text-6xl leading-none">Producto bonito, directo y premium.</h2>
         </div>
-        <p class="max-w-2xl text-cocoa/65 leading-8">Carta con producto más reconocible de coffee shop premium: bebidas, brunch y bakery. Visualmente tiene que darte hambre y sonar a negocio real.</p>
+        <p class="max-w-2xl text-espresso/65 leading-8">Visualmente más limpio y más creíble: bebidas, brunch y bakery con una presentación de cafetería premium moderna.</p>
       </div>
 
       <div class="grid lg:grid-cols-3 gap-6">
-        <article class="overflow-hidden rounded-[1.7rem] bg-white shadow-soft border border-cocoa/5">
-          <img class="h-72 w-full object-cover" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1000&q=80" alt="Café cappuccino">
+        <article class="overflow-hidden rounded-[1.7rem] bg-white shadow-soft border border-black/5">
+          <img class="h-72 w-full object-cover" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1000&q=80" alt="Café cappuccino premium">
           <div class="p-6">
             <div class="flex items-start justify-between gap-4">
-              <h3 class="font-display text-4xl leading-none">Café & espresso</h3>
-              <span class="text-latte font-extrabold">2,80€</span>
+              <h3 class="font-display text-4xl leading-none">Café de especialidad</h3>
+              <span class="text-taupe font-extrabold">2,80€</span>
             </div>
-            <p class="mt-4 text-cocoa/65 leading-7">Flat white, cappuccino, espresso doble y opciones con leche vegetal.</p>
+            <p class="mt-4 text-espresso/65 leading-7">Flat white, cappuccino, espresso doble y opciones vegetales.</p>
           </div>
         </article>
 
-        <article class="overflow-hidden rounded-[1.7rem] bg-white shadow-soft border border-cocoa/5">
-          <img class="h-72 w-full object-cover" src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=1000&q=80" alt="Tostada brunch">
+        <article class="overflow-hidden rounded-[1.7rem] bg-white shadow-soft border border-black/5">
+          <img class="h-72 w-full object-cover" src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=1000&q=80" alt="Brunch elegante">
           <div class="p-6">
             <div class="flex items-start justify-between gap-4">
-              <h3 class="font-display text-4xl leading-none">Brunch favorito</h3>
-              <span class="text-latte font-extrabold">7,50€</span>
+              <h3 class="font-display text-4xl leading-none">Brunch selecto</h3>
+              <span class="text-taupe font-extrabold">7,50€</span>
             </div>
-            <p class="mt-4 text-cocoa/65 leading-7">Tostadas de aguacate, huevos, bowls frescos y combinaciones mediterráneas.</p>
+            <p class="mt-4 text-espresso/65 leading-7">Tostadas, bowls, huevos y propuestas frescas con estilo limpio.</p>
           </div>
         </article>
 
-        <article class="overflow-hidden rounded-[1.7rem] bg-white shadow-soft border border-cocoa/5">
-          <img class="h-72 w-full object-cover" src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1000&q=80" alt="Bollería artesanal">
+        <article class="overflow-hidden rounded-[1.7rem] bg-white shadow-soft border border-black/5">
+          <img class="h-72 w-full object-cover" src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1000&q=80" alt="Bakery artesanal elegante">
           <div class="p-6">
             <div class="flex items-start justify-between gap-4">
               <h3 class="font-display text-4xl leading-none">Bakery artesanal</h3>
-              <span class="text-latte font-extrabold">3,90€</span>
+              <span class="text-taupe font-extrabold">3,90€</span>
             </div>
-            <p class="mt-4 text-cocoa/65 leading-7">Croissants, rolls, banana bread y dulce casero recién expuesto en barra.</p>
+            <p class="mt-4 text-espresso/65 leading-7">Croissants, rollos, banana bread y pastelería recién expuesta.</p>
           </div>
         </article>
       </div>
     </section>
 
-    <section id="galeria" class="max-w-7xl mx-auto px-6 lg:px-8 pb-20">
-      <div class="rounded-[2rem] bg-white/75 border border-cocoa/5 shadow-soft p-8 md:p-10">
+    <section id="espacio" class="max-w-7xl mx-auto px-6 lg:px-8 pb-20">
+      <div class="rounded-[2rem] bg-white/75 border border-black/5 shadow-soft p-8 md:p-10">
         <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-8">
           <div>
-            <div class="uppercase tracking-[0.32em] text-[11px] text-olive font-bold">galería</div>
-            <h2 class="mt-3 font-display text-5xl md:text-6xl leading-none">Ahora sí parece una cafetería.</h2>
+            <div class="uppercase tracking-[0.32em] text-[11px] text-mocha font-bold">espacio</div>
+            <h2 class="mt-3 font-display text-5xl md:text-6xl leading-none">Luz, café y orden visual.</h2>
           </div>
-          <p class="max-w-2xl text-cocoa/65 leading-8">He centrado las imágenes en café, mesas, brunch, producto y ambiente interior para que la percepción sea claramente de coffee shop premium.</p>
+          <p class="max-w-2xl text-espresso/65 leading-8">Una galería más sobria y premium, centrada en interior, barra, desayuno y detalles reales de cafetería.</p>
         </div>
 
         <div class="grid md:grid-cols-3 gap-4 auto-rows-[220px]">
-          <img class="rounded-[1.5rem] h-full w-full object-cover md:row-span-2" src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&q=80" alt="Interior cafetería bonita">
-          <img class="rounded-[1.5rem] h-full w-full object-cover" src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=900&q=80" alt="Mesa de desayuno">
-          <img class="rounded-[1.5rem] h-full w-full object-cover" src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=900&q=80" alt="Detalle de café">
-          <img class="rounded-[1.5rem] h-full w-full object-cover" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80" alt="Barra cafetería">
-          <img class="rounded-[1.5rem] h-full w-full object-cover" src="https://images.unsplash.com/photo-1481833761820-0509d3217039?auto=format&fit=crop&w=900&q=80" alt="Repostería y café">
+          <img class="rounded-[1.5rem] h-full w-full object-cover md:row-span-2" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80" alt="Interior coffee shop elegante">
+          <img class="rounded-[1.5rem] h-full w-full object-cover" src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=900&q=80" alt="Detalle café minimal">
+          <img class="rounded-[1.5rem] h-full w-full object-cover" src="https://images.unsplash.com/photo-1481833761820-0509d3217039?auto=format&fit=crop&w=900&q=80" alt="Bakery coffee shop">
+          <img class="rounded-[1.5rem] h-full w-full object-cover" src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=900&q=80" alt="Mesa brunch premium">
+          <img class="rounded-[1.5rem] h-full w-full object-cover" src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?auto=format&fit=crop&w=900&q=80" alt="Café y bollería elegante">
         </div>
       </div>
     </section>
 
     <section id="contacto" class="max-w-7xl mx-auto px-6 lg:px-8 pb-24">
       <div class="grid lg:grid-cols-[0.9fr_1.1fr] gap-6">
-        <div class="rounded-[2rem] bg-white border border-cocoa/5 shadow-soft p-8">
-          <div class="uppercase tracking-[0.32em] text-[11px] text-olive font-bold">contacto</div>
-          <h2 class="mt-3 font-display text-5xl leading-none">Ven a desayunar.</h2>
-          <div class="mt-8 space-y-4 text-cocoa/70 leading-8">
+        <div class="rounded-[2rem] bg-white border border-black/5 shadow-soft p-8">
+          <div class="uppercase tracking-[0.32em] text-[11px] text-mocha font-bold">contacto</div>
+          <h2 class="mt-3 font-display text-5xl leading-none">Ven a tomar café.</h2>
+          <div class="mt-8 space-y-4 text-espresso/70 leading-8">
             <p><strong>Dirección:</strong> Av. d'Isidor Macabich, 54, 07800 Eivissa</p>
             <p><strong>Horario:</strong> Lunes a domingo · 08:30 a 18:00</p>
             <p><strong>WhatsApp:</strong> +34 971 12 34 56</p>
@@ -223,12 +217,12 @@
             <p><strong>Email:</strong> hola@janacafeteria.es</p>
           </div>
           <div class="mt-8 flex flex-wrap gap-3">
-            <a class="rounded-full bg-cocoa text-white px-6 py-3 text-sm font-bold shadow-soft" href="https://wa.me/34971123456?text=Hola%20Jana%2C%20quiero%20reservar" target="_blank">WhatsApp</a>
-            <a class="rounded-full border border-cocoa/10 bg-oat px-6 py-3 text-sm font-bold" href="https://www.instagram.com/jana_cafeteria" target="_blank">Instagram</a>
+            <a class="rounded-full bg-espresso text-white px-6 py-3 text-sm font-bold shadow-soft" href="https://wa.me/34971123456?text=Hola%20Jana%2C%20quiero%20reservar" target="_blank">WhatsApp</a>
+            <a class="rounded-full border border-black/10 bg-bone px-6 py-3 text-sm font-bold" href="https://www.instagram.com/jana_cafeteria" target="_blank">Instagram</a>
           </div>
         </div>
 
-        <div class="rounded-[2rem] overflow-hidden border border-cocoa/5 shadow-soft min-h-[420px]">
+        <div class="rounded-[2rem] overflow-hidden border border-black/5 shadow-soft min-h-[420px]">
           <iframe class="w-full h-full" src="https://www.google.com/maps?q=Jana+Cafeter%C3%ADa,+Av.+d'Isidor+Macabich,+54,+07800+Eivissa,+Balearic+Islands&output=embed" loading="lazy"></iframe>
         </div>
       </div>
