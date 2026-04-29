@@ -4,26 +4,26 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Jana Cafetería | Ibiza</title>
-  <meta name="description" content="Jana Cafetería en Ibiza. Café de especialidad, brunch y bollería artesanal en un espacio cálido y elegante." />
+  <meta name="description" content="Jana Cafetería en Ibiza. Café de especialidad, brunch y repostería artesanal en un espacio elegante y profesional." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Canela:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #f5f0e8;
-      --panel: rgba(255,255,255,0.72);
-      --card: #fbf8f4;
-      --ink: #1f1a17;
-      --muted: #6e6258;
-      --line: rgba(31,26,23,0.08);
-      --sand: #dcc6ae;
-      --coffee: #6a4d3b;
-      --olive: #76816e;
-      --accent: #b98b65;
-      --shadow: 0 24px 70px rgba(31,26,23,0.09);
-      --radius-xl: 34px;
-      --radius-lg: 24px;
-      --max: 1260px;
+      --bg: #f3f5f7;
+      --surface: #ffffff;
+      --surface-soft: #eef2f5;
+      --ink: #16202a;
+      --muted: #5f6b76;
+      --line: #dde4ea;
+      --primary: #1f4e79;
+      --primary-dark: #173a5a;
+      --accent: #c08b5c;
+      --success: #2e7d5a;
+      --shadow: 0 20px 50px rgba(22,32,42,0.08);
+      --radius-xl: 28px;
+      --radius-lg: 20px;
+      --max: 1240px;
     }
 
     * { box-sizing: border-box; }
@@ -31,10 +31,7 @@
     body {
       margin: 0;
       font-family: Inter, system-ui, sans-serif;
-      background:
-        radial-gradient(circle at top right, rgba(185,139,101,0.14), transparent 20%),
-        radial-gradient(circle at left, rgba(118,129,110,0.08), transparent 18%),
-        var(--bg);
+      background: linear-gradient(180deg, #f7f9fb 0%, var(--bg) 100%);
       color: var(--ink);
       -webkit-font-smoothing: antialiased;
       text-rendering: optimizeLegibility;
@@ -47,14 +44,14 @@
     .topbar {
       position: sticky;
       top: 0;
-      z-index: 50;
-      backdrop-filter: blur(18px);
-      background: rgba(245,240,232,0.82);
+      z-index: 100;
+      background: rgba(255,255,255,0.88);
+      backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--line);
     }
 
     .topbar-inner {
-      min-height: 82px;
+      min-height: 78px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -68,15 +65,17 @@
     }
 
     .brand-title {
-      font-family: Georgia, 'Times New Roman', serif;
-      font-size: 2.2rem;
+      margin: 0;
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
       line-height: 1;
-      letter-spacing: -0.04em;
+      font-weight: 700;
+      letter-spacing: -0.03em;
     }
 
     .brand-sub {
       text-transform: uppercase;
-      letter-spacing: 0.34em;
+      letter-spacing: 0.32em;
       font-size: 0.68rem;
       color: var(--muted);
     }
@@ -85,162 +84,124 @@
       display: flex;
       align-items: center;
       gap: 28px;
-      color: var(--muted);
       font-size: 0.95rem;
+      color: var(--muted);
     }
+
+    nav a:hover { color: var(--ink); }
 
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      border-radius: 999px;
+      gap: 8px;
       padding: 14px 22px;
+      border-radius: 999px;
       font-weight: 700;
-      transition: transform 0.2s ease, opacity 0.2s ease;
+      transition: transform 0.2s ease, opacity 0.2s ease, background 0.2s ease;
+      border: 1px solid transparent;
     }
 
-    .btn:hover { transform: translateY(-2px); }
-    .btn-dark { background: var(--ink); color: white; box-shadow: var(--shadow); }
-    .btn-light { background: rgba(255,255,255,0.84); color: var(--ink); border: 1px solid rgba(255,255,255,0.35); }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary { background: var(--primary); color: white; box-shadow: var(--shadow); }
+    .btn-primary:hover { background: var(--primary-dark); }
+    .btn-secondary { background: white; color: var(--ink); border-color: var(--line); }
 
     .hero {
-      padding: 26px 0 18px;
+      padding: 34px 0 24px;
     }
 
     .hero-grid {
       display: grid;
-      grid-template-columns: 1.18fr 0.82fr;
-      gap: 18px;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 20px;
       align-items: stretch;
     }
 
-    .hero-main {
-      min-height: 84vh;
-      position: relative;
-      overflow: hidden;
-      border-radius: var(--radius-xl);
-      box-shadow: var(--shadow);
-      background: #ddd;
-    }
-
-    .hero-main img {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .hero-main::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(180deg, rgba(0,0,0,0.06), rgba(0,0,0,0.62));
-    }
-
     .hero-copy {
-      position: relative;
-      z-index: 2;
-      height: 100%;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-xl);
+      padding: 42px;
+      box-shadow: var(--shadow);
       display: flex;
       flex-direction: column;
-      justify-content: flex-end;
-      padding: 44px;
-      color: white;
+      justify-content: center;
     }
 
     .eyebrow {
+      display: inline-flex;
       width: fit-content;
-      padding: 10px 14px;
+      padding: 9px 14px;
       border-radius: 999px;
-      font-size: 0.7rem;
+      background: rgba(31,78,121,0.08);
+      color: var(--primary);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.22em;
       text-transform: uppercase;
-      letter-spacing: 0.24em;
-      background: rgba(255,255,255,0.1);
-      border: 1px solid rgba(255,255,255,0.2);
-      backdrop-filter: blur(10px);
     }
 
     .hero-title {
       margin: 18px 0 0;
-      max-width: 8ch;
-      font-family: Georgia, 'Times New Roman', serif;
-      font-size: clamp(3.8rem, 8vw, 7rem);
-      line-height: 0.88;
-      letter-spacing: -0.05em;
-      font-weight: 500;
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(3rem, 6vw, 5.4rem);
+      line-height: 0.95;
+      letter-spacing: -0.04em;
+      max-width: 9ch;
     }
 
     .hero-text {
-      margin: 18px 0 0;
-      max-width: 560px;
-      font-size: 1.02rem;
+      margin: 20px 0 0;
+      max-width: 58ch;
+      color: var(--muted);
       line-height: 1.9;
-      color: rgba(255,255,255,0.88);
+      font-size: 1rem;
     }
 
     .hero-actions {
-      margin-top: 28px;
       display: flex;
       flex-wrap: wrap;
       gap: 12px;
+      margin-top: 28px;
     }
 
-    .hero-side {
+    .hero-points {
+      margin-top: 30px;
       display: grid;
-      gap: 18px;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
     }
 
-    .card {
-      background: var(--panel);
+    .point {
+      padding: 16px 18px;
+      border-radius: 18px;
+      background: var(--surface-soft);
       border: 1px solid var(--line);
-      border-radius: var(--radius-xl);
-      box-shadow: var(--shadow);
-      backdrop-filter: blur(12px);
     }
 
-    .info-card {
-      padding: 30px;
+    .point strong {
+      display: block;
+      font-size: 0.98rem;
+      margin-bottom: 6px;
     }
 
-    .info-row {
-      display: flex;
-      justify-content: space-between;
-      gap: 18px;
-      padding-bottom: 16px;
-      margin-bottom: 16px;
-      border-bottom: 1px solid var(--line);
-      font-size: 0.95rem;
-    }
-
-    .info-row:last-child {
-      margin-bottom: 0;
-      padding-bottom: 0;
-      border-bottom: 0;
-    }
-
-    .info-label {
-      text-transform: uppercase;
-      letter-spacing: 0.22em;
-      font-size: 0.66rem;
+    .point span {
       color: var(--muted);
+      font-size: 0.92rem;
+      line-height: 1.65;
     }
 
-    .info-value {
-      text-align: right;
-      font-weight: 600;
-      line-height: 1.6;
-    }
-
-    .side-photo {
+    .hero-media {
       position: relative;
       overflow: hidden;
-      min-height: 280px;
       border-radius: var(--radius-xl);
+      min-height: 620px;
       box-shadow: var(--shadow);
+      background: #d8dde3;
     }
 
-    .side-photo img {
+    .hero-media img {
       position: absolute;
       inset: 0;
       width: 100%;
@@ -248,28 +209,39 @@
       object-fit: cover;
     }
 
-    .side-photo::after {
+    .hero-media::after {
       content: "";
       position: absolute;
       inset: 0;
-      background: linear-gradient(180deg, rgba(0,0,0,0.05), rgba(0,0,0,0.58));
+      background: linear-gradient(180deg, rgba(22,32,42,0.08), rgba(22,32,42,0.45));
     }
 
-    .side-photo p {
+    .hero-card {
       position: absolute;
-      left: 24px;
-      right: 24px;
-      bottom: 24px;
+      left: 22px;
+      right: 22px;
+      bottom: 22px;
       z-index: 2;
-      margin: 0;
-      color: white;
-      font-family: Georgia, 'Times New Roman', serif;
-      font-size: 2rem;
-      line-height: 0.98;
+      background: rgba(255,255,255,0.92);
+      border: 1px solid rgba(255,255,255,0.8);
+      border-radius: 22px;
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .hero-card-title {
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .hero-card-text {
+      color: var(--muted);
+      line-height: 1.7;
+      font-size: 0.95rem;
     }
 
     .section {
-      padding: 86px 0 0;
+      padding: 70px 0 0;
     }
 
     .section-head {
@@ -277,32 +249,30 @@
       justify-content: space-between;
       align-items: end;
       gap: 24px;
-      margin-bottom: 28px;
+      margin-bottom: 24px;
     }
 
     .section-tag {
+      color: var(--primary);
       text-transform: uppercase;
-      letter-spacing: 0.28em;
-      font-size: 0.68rem;
-      color: var(--olive);
+      letter-spacing: 0.26em;
+      font-size: 0.7rem;
       font-weight: 700;
     }
 
     .section-title {
       margin: 10px 0 0;
-      font-family: Georgia, 'Times New Roman', serif;
-      font-size: clamp(2.8rem, 5vw, 4.8rem);
-      line-height: 0.92;
-      letter-spacing: -0.05em;
-      font-weight: 500;
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.4rem, 4vw, 4.2rem);
+      line-height: 0.96;
+      letter-spacing: -0.04em;
       max-width: 11ch;
     }
 
     .section-copy {
-      max-width: 520px;
+      max-width: 560px;
       color: var(--muted);
       line-height: 1.9;
-      font-size: 1rem;
     }
 
     .menu-grid {
@@ -311,17 +281,20 @@
       gap: 18px;
     }
 
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow);
+    }
+
     .menu-card {
       overflow: hidden;
-      border-radius: 28px;
-      background: var(--card);
-      border: 1px solid var(--line);
-      box-shadow: var(--shadow);
     }
 
     .menu-card img {
       width: 100%;
-      height: 320px;
+      height: 280px;
       object-fit: cover;
     }
 
@@ -331,109 +304,92 @@
 
     .menu-top {
       display: flex;
+      align-items: start;
       justify-content: space-between;
       gap: 12px;
-      align-items: start;
     }
 
     .menu-title {
       margin: 0;
-      font-family: Georgia, 'Times New Roman', serif;
-      font-size: 2rem;
-      line-height: 0.95;
-      font-weight: 500;
+      font-size: 1.3rem;
+      font-weight: 700;
     }
 
     .menu-price {
-      font-weight: 800;
       color: var(--accent);
+      font-weight: 800;
       white-space: nowrap;
     }
 
     .menu-desc {
-      margin: 14px 0 0;
+      margin: 12px 0 0;
       color: var(--muted);
-      line-height: 1.85;
-      font-size: 0.96rem;
+      line-height: 1.8;
+      font-size: 0.95rem;
     }
 
-    .feature-band {
-      margin-top: 20px;
+    .feature-grid {
       display: grid;
-      grid-template-columns: 1.08fr 0.92fr;
-      gap: 18px;
+      grid-template-columns: 0.92fr 1.08fr;
+      gap: 20px;
       align-items: stretch;
-    }
-
-    .feature-text {
-      padding: 34px;
-    }
-
-    .feature-title {
-      margin: 0;
-      font-family: Georgia, 'Times New Roman', serif;
-      font-size: clamp(2.4rem, 4vw, 3.8rem);
-      line-height: 0.95;
-      font-weight: 500;
-      max-width: 10ch;
-    }
-
-    .feature-desc {
-      margin: 18px 0 0;
-      color: var(--muted);
-      line-height: 1.9;
-      max-width: 48ch;
-    }
-
-    .feature-points {
-      margin-top: 22px;
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 12px;
-    }
-
-    .point {
-      border-radius: 20px;
-      border: 1px solid var(--line);
-      background: rgba(255,255,255,0.55);
-      padding: 18px;
-    }
-
-    .point strong {
-      display: block;
-      margin-bottom: 8px;
-      font-size: 0.98rem;
-    }
-
-    .point span {
-      color: var(--muted);
-      font-size: 0.92rem;
-      line-height: 1.7;
     }
 
     .feature-photo {
       position: relative;
       overflow: hidden;
       border-radius: var(--radius-xl);
-      box-shadow: var(--shadow);
       min-height: 520px;
+      box-shadow: var(--shadow);
     }
 
     .feature-photo img {
-      position: absolute;
-      inset: 0;
       width: 100%;
       height: 100%;
       object-fit: cover;
+      position: absolute;
+      inset: 0;
     }
 
-    .gallery-wrap {
-      padding: 34px;
+    .feature-copy {
+      padding: 36px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .feature-list {
+      margin-top: 24px;
+      display: grid;
+      gap: 14px;
+    }
+
+    .feature-item {
+      padding: 18px 20px;
+      border-radius: 18px;
+      background: var(--surface-soft);
+      border: 1px solid var(--line);
+    }
+
+    .feature-item strong {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 1rem;
+    }
+
+    .feature-item span {
+      color: var(--muted);
+      line-height: 1.7;
+      font-size: 0.94rem;
+    }
+
+    .gallery-shell {
+      padding: 32px;
     }
 
     .gallery-grid {
       display: grid;
-      grid-template-columns: 1.15fr 0.85fr 0.85fr;
+      grid-template-columns: 1.1fr 0.9fr 0.9fr;
       grid-auto-rows: 220px;
       gap: 14px;
     }
@@ -442,7 +398,7 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
-      border-radius: 22px;
+      border-radius: 18px;
     }
 
     .gallery-grid img:first-child {
@@ -451,9 +407,9 @@
 
     .contact-grid {
       display: grid;
-      grid-template-columns: 0.9fr 1.1fr;
-      gap: 18px;
-      padding-bottom: 34px;
+      grid-template-columns: 0.88fr 1.12fr;
+      gap: 20px;
+      padding-bottom: 30px;
     }
 
     .contact-card {
@@ -461,21 +417,29 @@
     }
 
     .contact-list {
-      margin: 26px 0 0;
       display: grid;
       gap: 14px;
+      margin-top: 24px;
       color: var(--muted);
-      line-height: 1.85;
+      line-height: 1.8;
     }
 
     .contact-list strong { color: var(--ink); }
 
+    .contact-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 26px;
+    }
+
     .map-box {
       overflow: hidden;
-      border-radius: var(--radius-xl);
-      box-shadow: var(--shadow);
-      border: 1px solid var(--line);
       min-height: 420px;
+      border-radius: var(--radius-xl);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+      background: var(--surface);
     }
 
     .map-box iframe {
@@ -489,9 +453,9 @@
     }
 
     .footer-box {
-      background: rgba(255,255,255,0.62);
+      background: var(--surface);
       border: 1px solid var(--line);
-      border-radius: 24px;
+      border-radius: 22px;
       box-shadow: var(--shadow);
       padding: 22px 24px;
       display: flex;
@@ -505,21 +469,21 @@
       position: fixed;
       right: 18px;
       bottom: 18px;
-      z-index: 60;
-      width: 58px;
-      height: 58px;
+      z-index: 80;
+      width: 56px;
+      height: 56px;
       display: grid;
       place-items: center;
       border-radius: 999px;
       background: #25D366;
       color: white;
-      font-size: 1.35rem;
-      box-shadow: 0 18px 36px rgba(37,211,102,0.26);
+      font-size: 1.25rem;
+      box-shadow: 0 18px 36px rgba(37,211,102,0.28);
     }
 
-    @media (max-width: 1100px) {
+    @media (max-width: 1080px) {
       .hero-grid,
-      .feature-band,
+      .feature-grid,
       .contact-grid {
         grid-template-columns: 1fr;
       }
@@ -528,7 +492,7 @@
         grid-template-columns: repeat(2, 1fr);
       }
 
-      .feature-points {
+      .hero-points {
         grid-template-columns: 1fr;
       }
 
@@ -539,21 +503,16 @@
 
     @media (max-width: 760px) {
       nav { display: none; }
-      .hero-main { min-height: 70vh; }
-      .hero-copy { padding: 30px; }
-      .hero-title { max-width: 9ch; }
+      .hero-copy,
+      .feature-copy,
+      .gallery-shell,
+      .contact-card { padding: 24px; }
       .section-head { flex-direction: column; align-items: start; }
       .menu-grid,
-      .gallery-grid {
-        grid-template-columns: 1fr;
-      }
+      .gallery-grid { grid-template-columns: 1fr; }
       .gallery-grid img:first-child { grid-row: span 1; }
       .footer-box { flex-direction: column; }
-      .info-card,
-      .feature-text,
-      .gallery-wrap,
-      .contact-card { padding: 24px; }
-      .side-photo p { font-size: 1.7rem; }
+      .hero-media { min-height: 440px; }
     }
   </style>
 </head>
@@ -561,7 +520,7 @@
   <header class="topbar">
     <div class="container topbar-inner">
       <a href="#" class="brand">
-        <div class="brand-title">Jana</div>
+        <h1 class="brand-title">Jana</h1>
         <div class="brand-sub">cafetería · Ibiza</div>
       </a>
       <nav>
@@ -569,7 +528,7 @@
         <a href="#concepto">Concepto</a>
         <a href="#espacio">Espacio</a>
         <a href="#contacto">Contacto</a>
-        <a href="#contacto" class="btn btn-dark">Reservar</a>
+        <a href="#contacto" class="btn btn-primary">Reservar</a>
       </nav>
     </div>
   </header>
@@ -577,44 +536,37 @@
   <main>
     <section class="hero">
       <div class="container hero-grid">
-        <article class="hero-main">
-          <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1800&q=80" alt="Mesa de brunch elegante">
-          <div class="hero-copy">
-            <div class="eyebrow">specialty coffee · brunch · bakery</div>
-            <h1 class="hero-title">Una cafetería que sí se siente premium.</h1>
-            <p class="hero-text">He reiniciado el concepto hacia algo más sobrio, más elegante y mucho menos plantilla. Más aire, menos ruido, mejor fotografía y una presencia visual más seria.</p>
-            <div class="hero-actions">
-              <a href="#carta" class="btn btn-light">Ver carta</a>
-              <a href="#espacio" class="btn btn-dark">Ver espacio</a>
+        <article class="hero-copy">
+          <div class="eyebrow">propuesta profesional</div>
+          <h2 class="hero-title">Una imagen más seria, clara y profesional.</h2>
+          <p class="hero-text">He cambiado la dirección hacia un lenguaje visual más corporativo y ordenado. Menos efecto “plantilla”, menos exageración estética y una presencia más sólida para un negocio real.</p>
+          <div class="hero-actions">
+            <a href="#carta" class="btn btn-primary">Ver carta</a>
+            <a href="#contacto" class="btn btn-secondary">Contactar</a>
+          </div>
+          <div class="hero-points">
+            <div class="point">
+              <strong>Profesional</strong>
+              <span>Diseño limpio, mejor jerarquía y tono más serio.</span>
+            </div>
+            <div class="point">
+              <strong>Creíble</strong>
+              <span>Más parecido a una marca bien trabajada que a una demo.</span>
+            </div>
+            <div class="point">
+              <strong>Funcional</strong>
+              <span>Información clara, CTA visibles y lectura más rápida.</span>
             </div>
           </div>
         </article>
 
-        <aside class="hero-side">
-          <section class="card info-card">
-            <div class="info-row">
-              <div class="info-label">Dirección</div>
-              <div class="info-value">Av. d'Isidor Macabich, 54<br>07800 Eivissa</div>
-            </div>
-            <div class="info-row">
-              <div class="info-label">Horario</div>
-              <div class="info-value">Lunes a domingo<br>08:30 — 18:00</div>
-            </div>
-            <div class="info-row">
-              <div class="info-label">Propuesta</div>
-              <div class="info-value">Café de especialidad<br>Brunch selecto</div>
-            </div>
-            <div class="info-row">
-              <div class="info-label">Instagram</div>
-              <div class="info-value">@jana_cafeteria</div>
-            </div>
-          </section>
-
-          <section class="side-photo">
-            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80" alt="Café premium">
-            <p>Café bueno, luz suave y una imagen más cuidada.</p>
-          </section>
-        </aside>
+        <article class="hero-media">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=80" alt="Interior elegante de cafetería">
+          <div class="hero-card">
+            <div class="hero-card-title">Jana Cafetería</div>
+            <div class="hero-card-text">Café de especialidad, brunch y repostería artesanal en un espacio luminoso y cuidado en Ibiza.</div>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -623,42 +575,42 @@
         <div class="section-head">
           <div>
             <div class="section-tag">carta</div>
-            <h2 class="section-title">Pocas cosas, bien presentadas.</h2>
+            <h2 class="section-title">Una oferta clara y bien presentada.</h2>
           </div>
-          <p class="section-copy">La idea es que se vea como una cafetería real: café, brunch y bollería con imágenes fuertes y texto corto. Más apetecible, menos relleno.</p>
+          <p class="section-copy">La propuesta se centra en pocas categorías, fáciles de entender y visualmente sólidas. El objetivo es transmitir orden, calidad y confianza.</p>
         </div>
 
         <div class="menu-grid">
-          <article class="menu-card">
-            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80" alt="Coffee">
+          <article class="card menu-card">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80" alt="Café de especialidad">
             <div class="menu-body">
               <div class="menu-top">
-                <h3 class="menu-title">Coffee</h3>
+                <h3 class="menu-title">Café de especialidad</h3>
                 <div class="menu-price">2,80€</div>
               </div>
-              <p class="menu-desc">Espresso, flat white, cappuccino y bebidas con leche vegetal.</p>
+              <p class="menu-desc">Espresso, cappuccino, flat white y opciones con leche vegetal, preparados con una presentación cuidada.</p>
             </div>
           </article>
 
-          <article class="menu-card">
-            <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=1200&q=80" alt="Brunch">
+          <article class="card menu-card">
+            <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=1200&q=80" alt="Brunch mediterráneo">
             <div class="menu-body">
               <div class="menu-top">
-                <h3 class="menu-title">Brunch</h3>
+                <h3 class="menu-title">Brunch mediterráneo</h3>
                 <div class="menu-price">7,50€</div>
               </div>
-              <p class="menu-desc">Tostadas, bowls, huevos y platos frescos con toque mediterráneo.</p>
+              <p class="menu-desc">Tostadas, bowls, huevos y platos ligeros pensados para desayunos largos y servicio diario.</p>
             </div>
           </article>
 
-          <article class="menu-card">
-            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1200&q=80" alt="Bakery">
+          <article class="card menu-card">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1200&q=80" alt="Repostería artesanal">
             <div class="menu-body">
               <div class="menu-top">
-                <h3 class="menu-title">Bakery</h3>
+                <h3 class="menu-title">Repostería artesanal</h3>
                 <div class="menu-price">3,90€</div>
               </div>
-              <p class="menu-desc">Croissants, rolls y dulce artesanal recién salido de vitrina.</p>
+              <p class="menu-desc">Croissants, rolls y bollería del día con una selección sencilla y apetecible.</p>
             </div>
           </article>
         </div>
@@ -666,45 +618,45 @@
     </section>
 
     <section id="concepto" class="section">
-      <div class="container feature-band">
-        <article class="card feature-text">
-          <div class="section-tag">concepto</div>
-          <h2 class="feature-title">Menos decoración. Más identidad.</h2>
-          <p class="feature-desc">He cambiado el enfoque a una dirección más limpia y más alta de gama. No busca parecer una demo ni una plantilla recargada, sino una marca de cafetería elegante, creíble y actual.</p>
-          <div class="feature-points">
-            <div class="point">
-              <strong>Más limpio</strong>
-              <span>Más aire, mejor jerarquía y menos saturación visual.</span>
-            </div>
-            <div class="point">
-              <strong>Más cafetería</strong>
-              <span>Producto, interior y momentos de consumo más claros.</span>
-            </div>
-            <div class="point">
-              <strong>Más premium</strong>
-              <span>Composición sobria y estética más seria.</span>
-            </div>
-          </div>
+      <div class="container feature-grid">
+        <article class="feature-photo card">
+          <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1400&q=80" alt="Mesa de brunch elegante">
         </article>
 
-        <article class="feature-photo">
-          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1400&q=80" alt="Interior cafetería elegante">
+        <article class="card feature-copy">
+          <div class="section-tag">concepto</div>
+          <h2 class="section-title">Una web sobria, premium y más de negocio.</h2>
+          <p class="section-copy">La intención aquí no es impresionar con artificios, sino proyectar una marca cuidada. He apostado por tipografía sólida, color más contenido, espacios limpios y una estructura que transmite profesionalidad.</p>
+          <div class="feature-list">
+            <div class="feature-item">
+              <strong>Mejor estructura</strong>
+              <span>Bloques ordenados, contenido directo y lectura clara desde el primer scroll.</span>
+            </div>
+            <div class="feature-item">
+              <strong>Más confianza</strong>
+              <span>La estética se acerca más a una marca consolidada y menos a una landing experimental.</span>
+            </div>
+            <div class="feature-item">
+              <strong>Más útil</strong>
+              <span>Información importante visible: propuesta, carta, contacto y reserva.</span>
+            </div>
+          </div>
         </article>
       </div>
     </section>
 
     <section id="espacio" class="section">
-      <div class="container card gallery-wrap">
+      <div class="container card gallery-shell">
         <div class="section-head">
           <div>
             <div class="section-tag">espacio</div>
-            <h2 class="section-title">Una atmósfera más cálida y refinada.</h2>
+            <h2 class="section-title">Un entorno limpio y bien presentado.</h2>
           </div>
-          <p class="section-copy">Galería simple, visual y con mejor selección. Más interior, más café y menos sensación de collage repetido.</p>
+          <p class="section-copy">La galería busca reforzar una percepción más profesional: interior, producto y ambiente sin exceso decorativo.</p>
         </div>
 
         <div class="gallery-grid">
-          <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&q=80" alt="Interior cafetería bonita">
+          <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&q=80" alt="Interior cafetería">
           <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=900&q=80" alt="Detalle de café">
           <img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?auto=format&fit=crop&w=900&q=80" alt="Café y bollería">
           <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=900&q=80" alt="Mesa de brunch">
@@ -717,7 +669,7 @@
       <div class="container contact-grid">
         <article class="card contact-card">
           <div class="section-tag">contacto</div>
-          <h2 class="section-title">Ven a desayunar.</h2>
+          <h2 class="section-title">Información clara para reservar.</h2>
           <div class="contact-list">
             <div><strong>Dirección:</strong> Av. d'Isidor Macabich, 54, 07800 Eivissa</div>
             <div><strong>Horario:</strong> Lunes a domingo · 08:30 a 18:00</div>
@@ -725,9 +677,9 @@
             <div><strong>Instagram:</strong> @jana_cafeteria</div>
             <div><strong>Email:</strong> hola@janacafeteria.es</div>
           </div>
-          <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:26px;">
-            <a class="btn btn-dark" href="https://wa.me/34971123456?text=Hola%20Jana%2C%20quiero%20reservar" target="_blank">WhatsApp</a>
-            <a class="btn" style="background: var(--sand);" href="https://www.instagram.com/jana_cafeteria" target="_blank">Instagram</a>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="https://wa.me/34971123456?text=Hola%20Jana%2C%20quiero%20reservar" target="_blank">WhatsApp</a>
+            <a class="btn btn-secondary" href="https://www.instagram.com/jana_cafeteria" target="_blank">Instagram</a>
           </div>
         </article>
 
@@ -741,7 +693,7 @@
   <footer class="footer">
     <div class="container footer-box">
       <div>© 2026 Jana Cafetería · Ibiza</div>
-      <div>Nuevo concepto visual · reinicio completo</div>
+      <div>Diseño profesional · estructura clara · enfoque premium</div>
     </div>
   </footer>
 
